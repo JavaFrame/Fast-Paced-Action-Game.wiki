@@ -1,5 +1,3 @@
-[[TOC]]
-
 # Zusammenfassung
 
 Das Spiel soll ein faced paced action Game werde. Man soll sich schnell bewegen können und mit einem Nahkampfwaffe und einer Fernkampfwaffe die Gegner bekämpfen können.
