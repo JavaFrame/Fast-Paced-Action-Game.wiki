@@ -1,0 +1,5 @@
+- [Home](https://github.com/JavaFrame/Faced-Paced-Action-Game/wiki)
+- [Konzepte](https://github.com/JavaFrame/Faced-Paced-Action-Game/wiki/Konzepte)
+    - [Konzept 1: Mathe Clicker] (https://github.com/JavaFrame/Faced-Paced-Action-Game/wiki/Konzept-1:-Mathe-Clicker)
+    - [Konzept 2: Action Game] (https://github.com/JavaFrame/Faced-Paced-Action-Game/wiki/Konzept-2:-Action-Game)
+- [Sachtext - Game Design] (https://github.com/JavaFrame/Faced-Paced-Action-Game/wiki/Sachtext---Game-Design)
