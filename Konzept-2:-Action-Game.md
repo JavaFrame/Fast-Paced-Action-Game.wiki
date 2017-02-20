@@ -82,7 +82,7 @@ Das Inventar ist ein Grid in dem sich die Items/Waffen befinden. Die Items/Waffe
 
 Es wird Bosskämpfe geben. Dieser findet meistens in einer abgegrenzten Arena statt. Jeder Boss **muss anders bekämpft werden** und braucht seine eigene Strategie. Nachdem der Boss besiegt wurde, droppt er ein Item oder eine Waffe. Der Boss soll, falls im Level eine Mechanik "gelehrt" wurde, diese Testen, sonst soll er sich auf ein Thema, wie zB. eine Waffe oder eine Mechanik, konzentrieren. 
 
-**Bosse sollen/müssen ****hart**** sein!**
+**Bosse sollen/müssen hart sein!**
 
 ## Rätsel
 
