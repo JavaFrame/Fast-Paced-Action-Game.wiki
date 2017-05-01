@@ -1,7 +1,4 @@
 # Persönlicher Text
-
-[[TOC]]
-
 # Vorwort
 
 Hallo, 
